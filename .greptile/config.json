@@ -1,0 +1,22 @@
+{
+  "strictness": 2,
+  "commentTypes": ["logic", "syntax"],
+  "statusCheck": true,
+  "rules": [
+    {
+      "id": "evidence-first",
+      "rule": "Every platform claim must carry a check date or an unverified label; flag homepage marketing numbers presented as verified facts.",
+      "severity": "high"
+    },
+    {
+      "id": "no-secrets",
+      "rule": "Flag any credential, private key, wallet seed, or personal data added to the repository.",
+      "severity": "high"
+    },
+    {
+      "id": "honest-status",
+      "rule": "Dead or empty platforms must stay labelled dead/quiet; flag edits that soften status without new evidence.",
+      "severity": "medium"
+    }
+  ]
+}
